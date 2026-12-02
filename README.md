@@ -1,98 +1,59 @@
-<h2 align="center">Hi 👋! My name is Ashutosh Gairola and I'm a Software developer from India</h2>
+<h1 align="left">Hi, I'm Ashutosh Gairola</h1>
 
-###
+<p align="left">
+  <b>Backend &amp; Applied AI Engineer</b> at Gigmos Solutions, Gurugram.<br/>
+  I build secure FastAPI systems, document automation and signing pipelines, and offline AI tools that run on a laptop.
+</p>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ashutosh-Gairola&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://streak-stats.demolab.com?user=Ashutosh-Gairola&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Ashutosh-Gairola&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
+<p align="left">
+  <a href="https://ashutosh-gairola.github.io"><img src="https://img.shields.io/badge/Portfolio-16213A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/ashutosh-gairola-2k100"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ashutoshgairola2003@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-###
+---
 
-<img align="right" height="150" src="https://media1.tenor.com/m/GIYnmPBTFsUAAAAC/keyboard-anime.gif"  />
+### What I work on
 
-###
+- **Tamper-proof documents.** Letters generated from SharePoint templates, hashed, signed with a private key, stamped with a QR code and checked through a verification portal.
+- **Fast enterprise APIs.** Cut SharePoint document retrieval from 1–2 minutes to 2–5 seconds for 100+ files. Moved slow PowerApps screens to FastAPI + React.
+- **Secure integrations.** ICICI reverse-feed payments with encrypted payloads, Microsoft OAuth and role-based access.
+- **Local AI.** Offline RAG with LLaMA 3.2 via llama.cpp, and MCP servers that connect LLMs to real tools.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="30" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" height="30" alt="anaconda logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="30" alt="azure logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="30" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="30" alt="canva logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/codeigniter/codeigniter-plain.svg" height="30" alt="codeigniter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="30" alt="dart logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="30" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="30" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="30" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="30" alt="jupyter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="30" alt="opencv logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" height="30" alt="pycharm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
-</div>
+### Featured projects
 
-###
+| Project | What it does | Built with |
+|---|---|---|
+| [**ThinkBase**](https://github.com/Ashutosh-Gairola/ThinkBase) | Fully private RAG desktop app that answers questions about your documents with no internet. | llama.cpp · LLaMA 3.2 · BGE embeddings · ChromaDB |
+| [**MCP Agent**](https://github.com/Ashutosh-Gairola/MCP_Agent) | Model Context Protocol server connecting an LLM to external tools and systems. | Python · MCP |
+| [**PPEVision**](https://github.com/Ashutosh-Gairola/PPEVision) | Real-time PPE compliance detection built at Adani Power: 3,000+ annotated images, ~88% accuracy, ~5 FPS with automatic violation alerts. | YOLOv5 · OpenCV |
+| [**Z Plus War**](https://github.com/Ashutosh-Gairola/z_plus_war) | Browser game. [Play it](https://zpluswar.vercel.app). | JavaScript |
+| [**Todo app**](https://github.com/Ashutosh-Gairola/TodoFrontend) | Full-stack todo app with a [React frontend](https://todo-frontend-ten-zeta.vercel.app) and a [FastAPI backend](https://github.com/Ashutosh-Gairola/todoBackend). | React · FastAPI |
 
-<div align="left">
-  <a href="https://www.instagram.com/rookie_beast?igsh=MW56cm41YXQ5czZtMQ==" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href="https://discordapp.com/users/860034716945481758" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  </a>
-  <a href="ashutoshgairola2003@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/ashutosh-gairola-82131721b/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-</div>
+### Experience
 
-###
+- **SDE-1, Gigmos Solutions** (Jun 2025 – present)
+- **Software Developer Intern, Gigmos Solutions** (Dec 2024 – Jun 2025)
+- **Summer Intern, Adani Power** (Jul – Aug 2023): computer vision for plant safety
+- **B.Tech Computer Science**, The NorthCap University (2025)
 
-<br clear="both">
+Certified: AWS Cloud Practitioner · Microsoft Azure AI-900. Best Essay Award, IIT Hyderabad Model G20 (2023).
 
-<img src="https://raw.githubusercontent.com/Ashutosh-Gairola/Ashutosh-Gairola/output/snake.svg" alt="Snake animation" />
+### Tools I use
 
-###
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,react,js,html,css,mysql,mongodb,sqlite,azure,aws,githubactions,git,opencv,pytorch,cpp,java,flutter,figma,vscode&perline=10" alt="Tech stack" />
+</p>
 
-<div align="center">
-  <img src="https://profile-counter.glitch.me/Ashutosh-Gairola/count.svg?"  />
-</div>
+### GitHub activity
 
-###
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=Ashutosh-Gairola&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true" height="160" alt="GitHub stats" />
+  <img src="https://streak-stats.demolab.com?user=Ashutosh-Gairola&theme=github-dark-blue&hide_border=true" height="160" alt="GitHub streak" />
+</p>
+
+<img src="https://raw.githubusercontent.com/Ashutosh-Gairola/Ashutosh-Gairola/output/snake.svg" alt="Contribution snake" />
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=Ashutosh-Gairola&color=16213A&style=flat-square&label=Profile+views" alt="Profile views" />
+</p>
