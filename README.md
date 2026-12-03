@@ -40,7 +40,7 @@
 | [**ThinkBase**](https://github.com/Ashutosh-Gairola/ThinkBase) | Fully private RAG desktop app that answers questions about your documents offline. | llama.cpp · LLaMA 3.2 · BGE · ChromaDB |
 | [**MCP Agent**](https://github.com/Ashutosh-Gairola/MCP_Agent) | Model Context Protocol server connecting an LLM to external tools. | Python · MCP |
 | [**PPEVision**](https://github.com/Ashutosh-Gairola/PPEVision) | Real-time PPE compliance detection with automatic violation alerts. | YOLOv5 · OpenCV |
-| [**Portfolio**](https://github.com/Ashutosh-Gairola/Ashutosh-Gairola.github.io) | A portfolio you audit by reading it: your browser verifies each claim against a 3D Merkle tree, then mints you a signed certificate. [Try it](https://ashutosh-gairola.github.io) | Three.js · GSAP · Web Audio · Web Crypto |
+| [**Portfolio**](https://github.com/Ashutosh-Gairola/Ashutosh-Gairola.github.io) | A case file of five real systems you can operate: sign a letter and tamper with it, send an encrypted payment twice, race a slow API. [Try it](https://ashutosh-gairola.github.io) | Three.js · Web Crypto |
 | [**Z Plus War**](https://github.com/Ashutosh-Gairola/z_plus_war) | Browser game. [Play it](https://zpluswar.vercel.app) | JavaScript |
 
 ### Contributions in 3D
